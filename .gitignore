@@ -5,3 +5,6 @@ build/
 *.iml
 out/
 .env
+
+# Local launch configs: commands and paths differ per machine (Windows / macOS / Linux)
+.claude/launch.json
